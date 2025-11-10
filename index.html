@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardiac magnetic resonance images from a representative patient before and 12 months after mesenchymal stem cell (MSC) Injection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <h1>MSC 주입 전/후 심장 자기공명영상</h1>
+    <p>Cardiac magnetic resonance images from a representative patient before and 12 months after mesenchymal stem cell (MSC) Injection</p>
+
+
+    <div class="button-container">
+        <button id="btn1" onclick="showImage(1)">
+            BEFORE (전)
+        </button>
+
+        <button id="btn2" onclick="showImage(2)">
+            AFTER (후)
+        </button>
+    </div>
+
+   <div id="image-container"> 
+        <img id="research-img" src="" alt="연구 이미지">
+        <p id="image-caption" style="display: none;"></p>
+        </div>
+    
+    <p class="source-text">
+        출처: [ ©2014, American Medical Association ] 
+        <br> <a href="https://www.ahajournals.org/doi/10.1161/circresaha.118.311217" target="_blank">   
+        바로가기</a>
+        
+    </p>
+
+        
+    <script src="script.js"></script>
+
+</body>
+</html>
